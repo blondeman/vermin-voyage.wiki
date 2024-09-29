@@ -1,5 +1,3 @@
-# Design Sprint
-
 ## Overview
 
 ### Purpose
