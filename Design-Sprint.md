@@ -1,3 +1,5 @@
+Design game mechanics for more efficient planning
+
 ## Overview
 
 ### Purpose
