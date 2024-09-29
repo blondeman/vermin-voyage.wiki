@@ -1,5 +1,3 @@
-# Sprint x
-
 ## Overview
 
 ### Purpose
