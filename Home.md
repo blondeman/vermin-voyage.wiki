@@ -1,1 +1,1 @@
-Welcome to the vermin-voyage wiki!
+Welcome to the Vermin Voyage wiki!
