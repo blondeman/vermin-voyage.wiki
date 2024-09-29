@@ -5,6 +5,7 @@
 * [Gameplay](Gameplay)
 * [Story](Story)
 * [World Building](World-Building)
+* [References](References)
 
 ## Sprints
 
