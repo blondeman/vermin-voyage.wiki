@@ -17,11 +17,11 @@ An overview for the design of the moment to moment game play, so that it can be 
 
 ### Planned
 
-* Tasks: 0
+* Tasks: 1
 
 ### Completed
 
-* Tasks: 0
+* Tasks: 1
 
 ## Retrospective
 
