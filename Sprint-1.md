@@ -16,9 +16,8 @@ Prototype ship builder that lets you build, save, and load ships
 
 ### Completed
 
-* Tasks: 0
+* Tasks: 9
 
 ## Retrospective
 
-_what went well and what didn't_
-_what needs to be done in the next sprint and why it didn't fit into this one_
+I ended up with twice as many tasks as I initially thought, but always having tasks to do made it easy to do work and get something done while feeling accomplished for completing a task
